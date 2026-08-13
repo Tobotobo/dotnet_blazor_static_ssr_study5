@@ -2,7 +2,7 @@
 
 ## 概要
 
-* .NET Blazor の Static SSR をベースに、一部のコンポーネントのみ WebAssembly を使用するサンプル
+* .NET Blazor の Static SSR をベースに、一部のコンポーネントのみ InteractiveWebAssembly を使用するサンプル
 
 ![alt text](docs/images/image.png)
 
